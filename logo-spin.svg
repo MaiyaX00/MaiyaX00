@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <style>
+    .frame {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 16px;
+      font-weight: bold;
+      fill: #e6edf3; /* Light text for dark mode; change to #1f2328 for light mode */
+      white-space: pre;
+      opacity: 0;
+    }
+    /* 6-frame coin spin loop (2.4s total) */
+    .f1 { animation: spin 2.4s steps(1) infinite 0.0s; }
+    .f2 { animation: spin 2.4s steps(1) infinite 0.4s; }
+    .f3 { animation: spin 2.4s steps(1) infinite 0.8s; }
+    .f4 { animation: spin 2.4s steps(1) infinite 1.2s; }
+    .f5 { animation: spin 2.4s steps(1) infinite 1.6s; }
+    .f6 { animation: spin 2.4s steps(1) infinite 2.0s; }
+
+    @keyframes spin {
+      0%, 16.6% { opacity: 1; }
+      16.7%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <rect width="100%" height="100%" rx="12" fill="#0d1117" />
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f1">
+    <tspan x="50%" dy="1.15em">          ██          </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██      ██  ██      </tspan>
+    <tspan x="50%" dy="1.15em">██████████████████████</tspan>
+    <tspan x="50%" dy="1.15em">  ██      ██  ██      </tspan>
+    <tspan x="50%" dy="1.15em">██████████████████████</tspan>
+    <tspan x="50%" dy="1.15em">                      </tspan>
+    <tspan x="50%" dy="1.15em">██████████████████████</tspan>
+    <tspan x="50%" dy="1.15em">          ██          </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██████  ██  ██████  </tspan>
+    <tspan x="50%" dy="1.15em">  ██      ██  ██      </tspan>
+  </text>
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f2">
+    <tspan x="50%" dy="1.15em">       ▓▓       </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓    ▓▓  ▓▓   </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓    ▓▓  ▓▓   </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em">                </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em">       ▓▓       </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓    ▓▓  ▓▓   </tspan>
+  </text>
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f3">
+    <tspan x="50%" dy="1.15em">    ▒    </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒  ▒ ▒  </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em"> ▒  ▒ ▒  </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em">         </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em">    ▒    </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒  ▒ ▒  </tspan>
+  </text>
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f4">
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em"> </tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+    <tspan x="50%" dy="1.15em">║</tspan>
+  </text>
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f5">
+    <tspan x="50%" dy="1.15em">    ▒    </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em">  ▒ ▒  ▒ </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em">  ▒ ▒  ▒ </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em">         </tspan>
+    <tspan x="50%" dy="1.15em">▒▒▒▒▒▒▒▒▒</tspan>
+    <tspan x="50%" dy="1.15em">    ▒    </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em"> ▒▒ ▒ ▒▒ </tspan>
+    <tspan x="50%" dy="1.15em">  ▒ ▒  ▒ </tspan>
+  </text>
+
+  
+  <text x="50%" y="32" text-anchor="middle" class="frame f6">
+    <tspan x="50%" dy="1.15em">       ▓▓       </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em">   ▓▓  ▓▓    ▓▓ </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em">   ▓▓  ▓▓    ▓▓ </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em">                </tspan>
+    <tspan x="50%" dy="1.15em">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan>
+    <tspan x="50%" dy="1.15em">       ▓▓       </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em"> ▓▓▓▓  ▓▓  ▓▓▓▓ </tspan>
+    <tspan x="50%" dy="1.15em">   ▓▓  ▓▓    ▓▓ </tspan>
+  </text>
+</svg>
