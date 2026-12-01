@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 54" width="800" height="54">
+  <style>
+    .bg {
+      fill: #0d1117;
+    }
+    .txt {
+      font-family: 'Poppins', 'Inter', Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      fill: #e6edf3;
+      dominant-baseline: middle;
+    }
+    .accent {
+      fill: #FF5210;
+      font-weight: 700;
+    }
+    .cursor {
+      fill: #FF5210;
+      animation: blink 0.75s infinite;
+    }
+    .step {
+      opacity: 0;
+    }
+
+    /* Total loop: 16s across 5 roles (3.2s each: type -&gt; hold -&gt; backspace) */
+    .r1 { animation: role1 16s steps(1) infinite; }
+    .r2 { animation: role2 16s steps(1) infinite; }
+    .r3 { animation: role3 16s steps(1) infinite; }
+    .r4 { animation: role4 16s steps(1) infinite; }
+    .r5 { animation: role5 16s steps(1) infinite; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Role 1: designer (0s - 3.2s) */
+    @keyframes role1 {
+      0.00% { opacity: 1; }
+      0.50% { opacity: 0; }
+      100.00% { opacity: 0; }
+    }
+
+    /* Let's use smooth character-by-character opacity steps per word */
+  </style>
+
+  <rect width="100%" height="100%" rx="8" class="bg" />
+
+  <g transform="translate(24, 27)">
+    <text x="0" y="0" class="txt">i am a </text>
+
+    
+    <g class="role-group">
+      
+      <text x="64" y="0" class="txt accent">
+        <tspan class="c1a">d</tspan><tspan class="c1b">e</tspan><tspan class="c1c">s</tspan><tspan class="c1d">i</tspan><tspan class="c1e">g</tspan><tspan class="c1f">n</tspan><tspan class="c1g">e</tspan><tspan class="c1h">r</tspan>
+      </text>
+      <rect class="cur1 cursor" x="64" y="-11" width="2" height="22" />
+    </g>
+
+    
+    <g>
+      <text x="64" y="0" class="txt accent">
+        <tspan class="c2a">d</tspan><tspan class="c2b">a</tspan><tspan class="c2c">t</tspan><tspan class="c2d">a</tspan><tspan class="c2e"> </tspan><tspan class="c2f">a</tspan><tspan class="c2g">n</tspan><tspan class="c2h">a</tspan><tspan class="c2i">l</tspan><tspan class="c2j">y</tspan><tspan class="c2k">s</tspan><tspan class="c2l">t</tspan>
+      </text>
+      <rect class="cur2 cursor" x="64" y="-11" width="2" height="22" />
+    </g>
+
+    
+    <g>
+      <text x="64" y="0" class="txt accent">
+        <tspan class="c3a">d</tspan><tspan class="c3b">e</tspan><tspan class="c3c">v</tspan><tspan class="c3d">e</tspan><tspan class="c3e">l</tspan><tspan class="c3f">o</tspan><tspan class="c3g">p</tspan><tspan class="c3h">e</tspan><tspan class="c3i">r</tspan>
+      </text>
+      <rect class="cur3 cursor" x="64" y="-11" width="2" height="22" />
+    </g>
+
+    
+    <g>
+      <text x="64" y="0" class="txt accent">
+        <tspan class="c4a">s</tspan><tspan class="c4b">o</tspan><tspan class="c4c">f</tspan><tspan class="c4d">t</tspan><tspan class="c4e">w</tspan><tspan class="c4f">a</tspan><tspan class="c4g">r</tspan><tspan class="c4h">e</tspan><tspan class="c4i"> </tspan><tspan class="c4j">e</tspan><tspan class="c4k">n</tspan><tspan class="c4l">g</tspan><tspan class="c4m">i</tspan><tspan class="c4n">n</tspan><tspan class="c4o">e</tspan><tspan class="c4p">e</tspan><tspan class="c4q">r</tspan>
+      </text>
+      <rect class="cur4 cursor" x="64" y="-11" width="2" height="22" />
+    </g>
+
+    
+    <g>
+      <text x="64" y="0" class="txt accent">
+        <tspan class="c5a">U</tspan><tspan class="c5b">I</tspan><tspan class="c5c"> </tspan><tspan class="c5d">U</tspan><tspan class="c5e">X</tspan><tspan class="c5f"> </tspan><tspan class="c5g">d</tspan><tspan class="c5h">e</tspan><tspan class="c5i">s</tspan><tspan class="c5j">i</tspan><tspan class="c5k">g</tspan><tspan class="c5l">n</tspan><tspan class="c5m">e</tspan><tspan class="c5n">r</tspan>
+      </text>
+      <rect class="cur5 cursor" x="64" y="-11" width="2" height="22" />
+    </g>
+  </g>
+
+  <style>
+    /* Hide all letters &amp; cursors by default */
+    tspan, .cur1, .cur2, .cur3, .cur4, .cur5 { opacity: 0; }
+
+    /* Helper macro-like timing across 17.5s total loop:
+       Each role gets 3.5s:
+       - Type: first ~0.9s (0.08s per letter)
+       - Hold: ~1.2s
+       - Backspace: ~0.7s (0.06s per letter)
+       - Pause before next: ~0.7s
+    */
+
+    /* --- ROLE 1: designer (0.0s -&gt; 3.5s) --- */
+    .c1a { animation: t_1a 17.5s steps(1) infinite; }
+    .c1b { animation: t_1b 17.5s steps(1) infinite; }
+    .c1c { animation: t_1c 17.5s steps(1) infinite; }
+    .c1d { animation: t_1d 17.5s steps(1) infinite; }
+    .c1e { animation: t_1e 17.5s steps(1) infinite; }
+    .c1f { animation: t_1f 17.5s steps(1) infinite; }
+    .c1g { animation: t_1g 17.5s steps(1) infinite; }
+    .c1h { animation: t_1h 17.5s steps(1) infinite; }
+    .cur1 { animation: w1 17.5s steps(1) infinite; }
+
+    @keyframes w1  { 0.0% { opacity: 1; } 19.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1a { 0.4% { opacity: 1; } 17.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1b { 0.9% { opacity: 1; } 17.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1c { 1.4% { opacity: 1; } 16.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1d { 1.9% { opacity: 1; } 16.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1e { 2.4% { opacity: 1; } 16.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1f { 2.9% { opacity: 1; } 15.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1g { 3.4% { opacity: 1; } 15.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_1h { 3.9% { opacity: 1; } 14.8% { opacity: 0; } 100% { opacity: 0; } }
+
+    /* --- ROLE 2: data analyst (3.5s -&gt; 7.0s) --- */
+    .c2a { animation: t_2a 17.5s steps(1) infinite; }
+    .c2b { animation: t_2b 17.5s steps(1) infinite; }
+    .c2c { animation: t_2c 17.5s steps(1) infinite; }
+    .c2d { animation: t_2d 17.5s steps(1) infinite; }
+    .c2e { animation: t_2e 17.5s steps(1) infinite; }
+    .c2f { animation: t_2f 17.5s steps(1) infinite; }
+    .c2g { animation: t_2g 17.5s steps(1) infinite; }
+    .c2h { animation: t_2h 17.5s steps(1) infinite; }
+    .c2i { animation: t_2i 17.5s steps(1) infinite; }
+    .c2j { animation: t_2j 17.5s steps(1) infinite; }
+    .c2k { animation: t_2k 17.5s steps(1) infinite; }
+    .c2l { animation: t_2l 17.5s steps(1) infinite; }
+    .cur2 { animation: w2 17.5s steps(1) infinite; }
+
+    @keyframes w2  { 20.0% { opacity: 1; } 39.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2a { 20.4% { opacity: 1; } 37.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2b { 20.8% { opacity: 1; } 37.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2c { 21.2% { opacity: 1; } 36.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2d { 21.6% { opacity: 1; } 36.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2e { 22.0% { opacity: 1; } 36.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2f { 22.4% { opacity: 1; } 35.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2g { 22.8% { opacity: 1; } 35.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2h { 23.2% { opacity: 1; } 34.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2i { 23.6% { opacity: 1; } 34.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2j { 24.0% { opacity: 1; } 34.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2k { 24.4% { opacity: 1; } 33.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_2l { 24.8% { opacity: 1; } 33.2% { opacity: 0; } 100% { opacity: 0; } }
+
+    /* --- ROLE 3: developer (7.0s -&gt; 10.5s) --- */
+    .c3a { animation: t_3a 17.5s steps(1) infinite; }
+    .c3b { animation: t_3b 17.5s steps(1) infinite; }
+    .c3c { animation: t_3c 17.5s steps(1) infinite; }
+    .c3d { animation: t_3d 17.5s steps(1) infinite; }
+    .c3e { animation: t_3e 17.5s steps(1) infinite; }
+    .c3f { animation: t_3f 17.5s steps(1) infinite; }
+    .c3g { animation: t_3g 17.5s steps(1) infinite; }
+    .c3h { animation: t_3h 17.5s steps(1) infinite; }
+    .c3i { animation: t_3i 17.5s steps(1) infinite; }
+    .cur3 { animation: w3 17.5s steps(1) infinite; }
+
+    @keyframes w3  { 40.0% { opacity: 1; } 59.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3a { 40.4% { opacity: 1; } 57.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3b { 40.9% { opacity: 1; } 57.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3c { 41.4% { opacity: 1; } 56.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3d { 41.9% { opacity: 1; } 56.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3e { 42.4% { opacity: 1; } 56.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3f { 42.9% { opacity: 1; } 55.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3g { 43.4% { opacity: 1; } 55.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3h { 43.9% { opacity: 1; } 54.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_3i { 44.4% { opacity: 1; } 54.4% { opacity: 0; } 100% { opacity: 0; } }
+
+    /* --- ROLE 4: software engineer (10.5s -&gt; 14.0s) --- */
+    .c4a { animation: t_4a 17.5s steps(1) infinite; }
+    .c4b { animation: t_4b 17.5s steps(1) infinite; }
+    .c4c { animation: t_4c 17.5s steps(1) infinite; }
+    .c4d { animation: t_4d 17.5s steps(1) infinite; }
+    .c4e { animation: t_4e 17.5s steps(1) infinite; }
+    .c4f { animation: t_4f 17.5s steps(1) infinite; }
+    .c4g { animation: t_4g 17.5s steps(1) infinite; }
+    .c4h { animation: t_4h 17.5s steps(1) infinite; }
+    .c4i { animation: t_4i 17.5s steps(1) infinite; }
+    .c4j { animation: t_4j 17.5s steps(1) infinite; }
+    .c4k { animation: t_4k 17.5s steps(1) infinite; }
+    .c4l { animation: t_4l 17.5s steps(1) infinite; }
+    .c4m { animation: t_4m 17.5s steps(1) infinite; }
+    .c4n { animation: t_4n 17.5s steps(1) infinite; }
+    .c4o { animation: t_4o 17.5s steps(1) infinite; }
+    .c4p { animation: t_4p 17.5s steps(1) infinite; }
+    .c4q { animation: t_4q 17.5s steps(1) infinite; }
+    .cur4 { animation: w4 17.5s steps(1) infinite; }
+
+    @keyframes w4  { 60.0% { opacity: 1; } 79.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4a { 60.3% { opacity: 1; } 77.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4b { 60.6% { opacity: 1; } 77.3% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4c { 60.9% { opacity: 1; } 77.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4d { 61.2% { opacity: 1; } 76.7% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4e { 61.5% { opacity: 1; } 76.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4f { 61.8% { opacity: 1; } 76.1% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4g { 62.1% { opacity: 1; } 75.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4h { 62.4% { opacity: 1; } 75.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4i { 62.7% { opacity: 1; } 75.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4j { 63.0% { opacity: 1; } 74.9% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4k { 63.3% { opacity: 1; } 74.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4l { 63.6% { opacity: 1; } 74.3% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4m { 63.9% { opacity: 1; } 74.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4n { 64.2% { opacity: 1; } 73.7% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4o { 64.5% { opacity: 1; } 73.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4p { 64.8% { opacity: 1; } 73.1% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_4q { 65.1% { opacity: 1; } 72.8% { opacity: 0; } 100% { opacity: 0; } }
+
+    /* --- ROLE 5: UI UX designer (14.0s -&gt; 17.5s) --- */
+    .c5a { animation: t_5a 17.5s steps(1) infinite; }
+    .c5b { animation: t_5b 17.5s steps(1) infinite; }
+    .c5c { animation: t_5c 17.5s steps(1) infinite; }
+    .c5d { animation: t_5d 17.5s steps(1) infinite; }
+    .c5e { animation: t_5e 17.5s steps(1) infinite; }
+    .c5f { animation: t_5f 17.5s steps(1) infinite; }
+    .c5g { animation: t_5g 17.5s steps(1) infinite; }
+    .c5h { animation: t_5h 17.5s steps(1) infinite; }
+    .c5i { animation: t_5i 17.5s steps(1) infinite; }
+    .c5j { animation: t_5j 17.5s steps(1) infinite; }
+    .c5k { animation: t_5k 17.5s steps(1) infinite; }
+    .c5l { animation: t_5l 17.5s steps(1) infinite; }
+    .c5m { animation: t_5m 17.5s steps(1) infinite; }
+    .c5n { animation: t_5n 17.5s steps(1) infinite; }
+    .cur5 { animation: w5 17.5s steps(1) infinite; }
+
+    @keyframes w5  { 80.0% { opacity: 1; } 99.5% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5a { 80.4% { opacity: 1; } 97.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5b { 80.8% { opacity: 1; } 97.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5c { 81.2% { opacity: 1; } 96.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5d { 81.6% { opacity: 1; } 96.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5e { 82.0% { opacity: 1; } 96.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5f { 82.4% { opacity: 1; } 95.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5g { 82.8% { opacity: 1; } 95.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5h { 83.2% { opacity: 1; } 94.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5i { 83.6% { opacity: 1; } 94.4% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5j { 84.0% { opacity: 1; } 94.0% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5k { 84.4% { opacity: 1; } 93.6% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5l { 84.8% { opacity: 1; } 93.2% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5m { 85.2% { opacity: 1; } 92.8% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes t_5n { 85.6% { opacity: 1; } 92.4% { opacity: 0; } 100% { opacity: 0; } }
+  </style>
+</svg>
