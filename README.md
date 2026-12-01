@@ -11,18 +11,14 @@
   <img src="./logo-spin.svg" alt="Dryple Logo ASCII Animation" width="100%" />
 </p>
 
-<table width="100%">
-  <tr>
-    <th align="left" valign="middle" style="border: none; padding: 0;">
-      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=14&duration=2500&pause=900&color=C0C0C0&vCenter=true&width=320&lines=designer;data+analyst;developer;software+engineer;UI+UX+designer" alt="Typing SVG" /></a>
-    </th>
-    <th align="right" valign="middle" style="border: none; padding: 0;">
-      <img src="https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/PHP-181717?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-181717?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-    </th>
-  </tr>
-</table>
+<div align="left">
+  <a href="https://git.io/typing-svg"><img align="left" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=14&duration=2500&pause=900&color=C0C0C0&vCenter=true&width=320&lines=designer;data+analyst;developer;software+engineer;UI+UX+designer" alt="Typing SVG" /></a>
+  <p align="right">
+    <img src="https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="https://img.shields.io/badge/PHP-181717?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/HTML5-181717?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  </p>
+</div>
