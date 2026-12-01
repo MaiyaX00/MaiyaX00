@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
   <style>
     .frame {
       font-family: 'Courier New', Courier, monospace;
       font-size: 16px;
       font-weight: bold;
-      fill: #e6edf3; /* Light text for dark mode; change to #1f2328 for light mode */
+      fill: #e6edf3;
       white-space: pre;
       opacity: 0;
     }
-    /* 6-frame coin spin loop (2.4s total) */
     .f1 { animation: spin 2.4s steps(1) infinite 0.0s; }
     .f2 { animation: spin 2.4s steps(1) infinite 0.4s; }
     .f3 { animation: spin 2.4s steps(1) infinite 0.8s; }
