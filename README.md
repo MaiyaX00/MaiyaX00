@@ -17,5 +17,3 @@
     <img src="https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   </p>
 </div>
-
-<img src="./bottom-fade.svg" alt="Bottom Fade Gradient" width="100%" height="120" />
