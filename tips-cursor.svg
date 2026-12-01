@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="12" height="22" viewBox="0 0 12 22">
-  <rect x="4" y="3" width="2" height="16" fill="#C0C0C0">
-    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
-  </rect>
-</svg>
