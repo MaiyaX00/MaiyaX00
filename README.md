@@ -8,5 +8,5 @@
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username) <br>
 
 <p align="center">
-  <img src="./logo-spin.svg" alt="Dryple Logo ASCII Animation" width="750" />
+  <img src="./logo-spin.svg" alt="Dryple Logo ASCII Animation" width="100%" />
 </p>
