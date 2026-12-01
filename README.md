@@ -1,6 +1,6 @@
 # 🎄 Dileepa Ariyawansha
 **`Aspiring Data Analyst`**<br>
-<br>a BSc (Hons) in Data Science undergraduate, Windows desktop & full-stack developer, and UI/UX designer under Drayple. I turn complex datasets and ideas into clean, human-centered digital products.<br>
+<br>I turn complex datasets and ideas into clean, human-centered digital products.<br>
 
 <p align="center">
   <img src="./logo-spin.svg" alt="Dryple Logo ASCII Animation" width="100%" />
