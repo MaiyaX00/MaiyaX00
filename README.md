@@ -3,7 +3,7 @@
 <br>I turn complex datasets and ideas into clean, human-centered digital products.<br>
 
 <p align="center">
-  <img src="./logo-spin.svg?v=3" alt="Dryple Logo ASCII Animation" width="100%" />
+  <img src="./logo-spin.svg?v=4" alt="Dryple Logo ASCII Animation" width="100%" />
 </p>
 
 <div align="left">
